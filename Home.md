@@ -11,3 +11,11 @@
 ![](https://lh6.googleusercontent.com/WpF02PNY_N-6srp4HpksSaJ1kmHTLtfU8mf-PRvC9gp2xjm8dKHZ-sHJPNb2j3y4LKDvBSSJgJxlt5cmlCQJ=w1920-h937)
 
 ***
+## How to convert to .exe ? 
+* Open terminal [Windows : cmd , Linux : terminal , MacOs : terminal]
+* Go to the directory where the project [ImageResize.py] is located 
+* Run the "pip install pyinstaller" command [without quotes]
+* Run the "pyinstaller --onefile ImageResize.py" command 
+* Tadaa ~\dist\ImageResize.exe 
+* Or you can download from here [click to download ;}](https://drive.google.com/file/d/1lBXJd053I08kEsn9iCI4-tPtVoyZj5Dl/view?usp=sharing)
+ 
